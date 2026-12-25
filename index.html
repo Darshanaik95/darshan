@@ -1,110 +1,199 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Darshan - Computer Science Engineering Student Portfolio">
-<title>Darshan | Portfolio</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-<header>
-    <div class="logo">Darshan.</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </nav>
-</header>
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
 
-<main>
+header {
+    background: #111a30;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
 
-<section class="hero" id="home">
-    <img src="profile.jpeg" alt="Darshan Profile Photo" class="profile-photo">
+.logo {
+    font-size: 24px;
+    color: #55d6be;
+    font-weight: bold;
+}
 
-    <p class="tag">WELCOME TO MY PORTFOLIO</p>
-    <h1>Hello, I'm <span>Darshan</span></h1>
-    <h3>Computer Science Engineering Student</h3>
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
 
-    <p>
-        I'm a student at MMEC, Belagavi, interested in programming,
-        web development and learning new technologies.
-    </p>
+nav a:hover {
+    color: #55d6be;
+}
 
-    <div>
-        <a class="btn" href="#contact">Contact Me</a>
-        <a class="btn secondary" href="biodata.html">View Biodata</a>
-        <a class="btn secondary" href="resume.html">View Resume</a>
-    </div>
-</section>
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
 
-<section id="about">
-    <h2>About Me</h2>
-    <div class="content">
-        <p>My name is Darshan. I am pursuing Computer Science Engineering at MMEC, Belagavi.</p>
-        <p>I enjoy learning programming languages and developing websites. I aim to improve my technical knowledge and practical skills.</p>
-        <br>
-        <p><strong>USN:</strong> 2MM24CS019</p>
-        <p><strong>College:</strong> MMEC, Belagavi</p>
-        <p><strong>Branch:</strong> Computer Science Engineering</p>
-    </div>
-</section>
+.profile-photo {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #55d6be;
+    box-shadow: 0 0 25px rgba(85, 214, 190, 0.4);
+    margin-bottom: 25px;
+}
 
-<section id="skills">
-    <h2>My Skills</h2>
-    <div class="cards">
-        <div class="card"><h3>C Programming</h3><p>Programming fundamentals</p></div>
-        <div class="card"><h3>Python</h3><p>Python basics</p></div>
-        <div class="card"><h3>HTML</h3><p>Web page structure</p></div>
-        <div class="card"><h3>CSS</h3><p>Web page styling</p></div>
-        <div class="card"><h3>JavaScript</h3><p>JavaScript basics</p></div>
-        <div class="card"><h3>UNIX</h3><p>UNIX basics</p></div>
-    </div>
-</section>
+.hero h1 {
+    font-size: clamp(35px, 7vw, 60px);
+    margin: 10px;
+}
 
-<section id="projects">
-    <h2>My Project</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>Personal Portfolio Website</h3>
-            <p>A personal website created using HTML and CSS to display my profile, skills, biodata and resume.</p>
-        </div>
-    </div>
-</section>
+.hero h1 span {
+    color: #55d6be;
+}
 
-<section id="contact">
-    <h2>Contact Me</h2>
-    <div class="content">
-        <p>Email:
-            <a href="mailto:dn1900803@gmail.com">dn1900803@gmail.com</a>
-        </p>
+.hero p {
+    color: #c4cadd;
+    max-width: 650px;
+    margin: 10px;
+}
 
-        <p>Phone:
-            <a href="tel:9663734459">9663734459</a>
-        </p>
+.tag {
+    color: #55d6be;
+    letter-spacing: 3px;
+}
 
-        <p>GitHub:
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit GitHub</a>
-        </p>
+.btn {
+    display: inline-block;
+    background: #55d6be;
+    color: #07111d;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px 5px;
+}
 
-        <br>
-        <h3>Scan to Visit My Website</h3>
-        <img class="qr"
-             src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&amp;data=https%3A%2F%2Fdarshan.github.io%2F"
-             alt="QR code for Darshan's portfolio">
-    </div>
-</section>
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
 
-</main>
+.btn.secondary {
+    background: transparent;
+    color: #55d6be;
+    border: 1px solid #55d6be;
+}
 
-<footer>
-    <p>© 2026 Darshan | Personal Portfolio</p>
-</footer>
+.btn.secondary:hover {
+    background: #55d6be;
+    color: #07111d;
+}
 
-</body>
-</html>
+section {
+    padding: 65px 9%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #55d6be;
+}
+
+.content {
+    max-width: 850px;
+    margin: auto;
+    color: #c4cadd;
+}
+
+.content p {
+    margin-bottom: 10px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #151f38;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263653;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #55d6be;
+}
+
+.card h3 {
+    color: #55d6be;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #c4cadd;
+}
+
+.qr {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    width: 180px;
+    height: 180px;
+    margin: 20px auto;
+}
+
+footer {
+    background: #111a30;
+    text-align: center;
+    padding: 22px;
+    color: #aaa;
+}
+
+a {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .profile-photo {
+        width: 155px;
+        height: 155px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
